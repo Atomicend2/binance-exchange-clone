@@ -144,6 +144,7 @@ svg {
 .brand svg {
  width: 25px;
  height: 25px;
+ object-fit: contain; /* Prevents jumping */
 }
 
 .main-nav {
@@ -192,7 +193,9 @@ svg {
 }
 
 .main {
- min-height: calc(100vh - var(--header-height) - 180px);
+ /* REMOVED: min-height: calc(100vh - var(--header-height) - 180px); */
+ padding-top: 20px;
+ padding-bottom: 20px;
 }
 
 .container {
@@ -230,13 +233,14 @@ svg {
  color: var(--yellow);
 }
 
+/* FIX: Hero Section Layout */
 .hero {
- min-height: 510px;
+ min-height: auto; /* Changed from 510px */
  padding: 74px 0 52px;
  display: grid;
- grid-template-columns: 1.08fr 0.92fr;
- align-items: center;
+ grid-template-columns: 1fr 1fr;
  gap: 70px;
+ align-items: start; /* Changed from center */
 }
 
 .hero h1 {
@@ -558,7 +562,7 @@ tbody tr:hover {
 }
 
 .auth-page {
- min-height: calc(100vh - 64px);
+ min-height: calc(100vh - var(--header-height) - 40px);
  padding: 55px 20px;
  display: grid;
  place-items: start center;
@@ -1249,24 +1253,19 @@ tbody tr:hover {
 .main-nav {
  gap: 15px;
  }
-
 .main-nav a {
  font-size: 13px;
  }
-
 .hero {
  gap: 35px;
  }
-
 .trade-top {
  gap: 18px;
  overflow-x: auto;
  }
-
 .admin-stats {
  grid-template-columns: repeat(2, 1fr);
  }
-
 .admin-balance-form {
  grid-template-columns: 1fr 1fr;
  }
@@ -1276,12 +1275,10 @@ tbody tr:hover {
 .header-inner {
  padding: 0 16px;
  }
-
 .mobile-toggle {
  display: block;
  margin-left: auto;
  }
-
 .main-nav {
  position: absolute;
  top: 64px;
@@ -1296,45 +1293,36 @@ tbody tr:hover {
  border-bottom: 1px solid var(--line);
  background: var(--surface);
  }
-
 .main-nav.open {
  display: flex;
  }
-
 .main-nav a {
  height: 44px;
  }
-
 .header-actions {
  margin-left: 0;
  }
-
 .header-user {
  display: none;
  }
-
 .hero {
  padding-top: 45px;
  grid-template-columns: 1fr;
  }
-
 .hero-market-card {
  max-width: 600px;
+ margin: 0 auto;
  }
-
 .trade-grid {
  grid-template-columns: 1fr;
  }
-
 .order-side {
  grid-template-columns: 1fr 1fr;
  grid-template-rows: auto;
  }
-
 .wallet-layout {
  grid-template-columns: 1fr;
  }
-
 .admin-balance-form {
  grid-template-columns: 1fr 1fr;
  }
@@ -1345,116 +1333,91 @@ tbody tr:hover {
 .wide-container {
  width: min(100% - 24px, 1280px);
  }
-
 .brand {
  font-size: 18px;
  }
-
 .header-actions.btn-ghost,
 .header-actions.header-user {
  display: none;
  }
-
 .header-actions.btn {
  min-height: 36px;
  padding: 7px 12px;
  }
-
 .hero {
  min-height: auto;
  padding-bottom: 35px;
  }
-
 .hero h1 {
  font-size: 38px;
  letter-spacing: -1px;
  }
-
 .hero-form {
  flex-direction: column;
  }
-
 .hero-stats {
  gap: 22px;
  }
-
 .hero-stat strong {
  font-size: 18px;
  }
-
 .hero-market-row {
  padding: 13px;
  gap: 10px;
  }
-
 .section-heading h2 {
  font-size: 23px;
  }
-
 .search-box {
  width: 100%;
  }
-
 .page-title-row {
  align-items: flex-start;
  flex-direction: column;
  }
-
 .auth-card {
  padding: 24px 20px;
  }
-
 .trade-forms {
  padding: 15px;
  grid-template-columns: 1fr;
  }
-
 .order-side {
  grid-template-columns: 1fr;
  }
-
 .chart-wrap {
  height: 320px;
  }
-
 .trade-top {
  align-items: flex-start;
  }
-
 .wallet-summary {
  align-items: flex-start;
  flex-direction: column;
  }
-
 .wallet-actions {
  width: 100%;
  flex-wrap: wrap;
  }
-
 .wallet-balance h1 {
  font-size: 28px;
  }
-
 .footer-inner {
  flex-direction: column;
  }
-
 .footer-links {
  flex-wrap: wrap;
  }
-
 .admin-stats {
  grid-template-columns: 1fr 1fr;
  }
-
 .admin-balance-form {
  grid-template-columns: 1fr;
  }
-
 .convert-card {
  padding: 20px;
  }
-
+ 
  th,
  td {
  padding: 12px 14px;
