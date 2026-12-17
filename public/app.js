@@ -184,12 +184,23 @@ function handleError(error) {
 }
 
 function logo() {
- return `
- <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
- <path fill="currentColor" d="m16 3 4.2 4.2L16 11.4l-4.2-4.2L16 3Zm-8.4 8.4 4.2 4.2-4.2 4.2-4.2-4.2 4.2-4.2Zm16.8 0 4.2 4.2-4.2 4.2-4.2-4.2 4.2-4.2ZM16 11.4l4.2 4.2-4.2 4.2-4.2-4.2 4.2-4.2Zm0 8.4 4.2 4.2L16 28l-4.2-4.2 4.2-4.2Z"/>
- </svg>
- <span>BINANCE</span>
- `;
+  return `
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <g fill="#F0B90B">
+      <!-- Top chevron -->
+      <polygon points="50,25 65,40.5 60,45.5 50,35.5 39.5,45.5 34.5,40.5"/>
+      <!-- Bottom chevron -->
+      <polygon points="50,75 65,59.5 60,54.5 50,64.5 39.5,54.5 34.5,59.5"/>
+      <!-- Left diamond -->
+      <polygon points="25,50 30.5,44.5 36,50 30.5,55.5"/>
+      <!-- Right diamond -->
+      <polygon points="64,50 69.5,44.5 75,50 69.5,55.5"/>
+      <!-- Center diamond -->
+      <polygon points="50,43.3 56.7,50 50,56.7 43.3,50"/>
+    </g>
+  </svg>
+  <span>BINANCE</span>
+  `;
 }
 
 function header() {
